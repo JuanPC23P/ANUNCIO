@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Item de Tarefa</title>
+  <style>
+    .tarefa {
+      width: 300px;
+      margin: 20px auto;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      font-family: Arial, sans-serif;
+    }
+
+    .tarefa h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 20px;
+      color: #333;
+    }
+
+    .tarefa p {
+      margin: 0 0 12px 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .tarefa .status {
+      padding: 4px 8px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .status-pendente {
+      background-color: #e74c3c; /* vermelho */
+    }
+
+    .status-em-progresso {
+      background-color: #f1c40f; /* amarelo */
+      color: #000;
+    }
+
+    .status-concluida {
+      background-color: #2ecc71; /* verde */
+    }
+
+    /* Desafio extra: riscar o título se a tarefa estiver concluída */
+    .concluida h3 {
+      text-decoration: line-through;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Exemplo de tarefa pendente -->
+  <div class="tarefa">
+    <h3>Estudar HTML e CSS</h3>
+    <p>Revisar os principais elementos e propriedades de estilo.</p>
+    <span class="status status-pendente">Pendente</span>
+  </div>
+
+  <!-- Exemplo de tarefa em progresso -->
+  <div class="tarefa">
+    <h3>Desenvolver layout da página</h3>
+    <p>Criar o cabeçalho e o rodapé usando Flexbox.</p>
+    <span class="status status-em-progresso">Em Progresso</span>
+  </div>
+
+  <!-- Exemplo de tarefa concluída -->
+  <div class="tarefa concluida">
+    <h3>Instalar o VS Code</h3>
+    <p>Fazer download do site oficial e instalar as extensões recomendadas.</p>
+    <span class="status status-concluida">Concluída</span>
+  </div>
+
+</body>
+</html>
